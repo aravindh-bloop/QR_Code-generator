@@ -17,6 +17,7 @@ def show_qr():
     qr.add_data(ask())
     qr.make(fit=False)
     img=qr.make_image(fill_color = "black", back_color = "white")
+    img.save("qr.png")
     img.show()
 
 main()
